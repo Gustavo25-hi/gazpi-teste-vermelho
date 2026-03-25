@@ -1,0 +1,114 @@
+
+body {
+    background-color: #000000; 
+    margin: 0;
+    color: rgb(190, 190, 190);
+    font-family: Didot, serif; 
+    overflow-x: hidden;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+#titulo {
+    color: rgb(207, 0, 0); 
+    font-size: clamp(40px, 10vw, 70px);
+    text-shadow: 10px 10px 5px rgb(22, 3, 3);
+    text-align: center;
+    margin: 50px 0;
+}
+
+
+.right-align {
+    align-self: flex-end;
+    text-align: right;
+    margin-right: 10%;
+    margin-bottom: 20px;
+}
+
+.left-align {
+    align-self: flex-start; 
+    margin-left: 5%;
+    margin-bottom: 60px;
+}
+
+.center-align {
+    align-self: center; 
+    margin-top: 30px;
+}
+
+
+#fotoolhos {
+    width: 150%;
+    max-width: 400px; 
+    border-radius: 5px;
+}
+
+#spawn {
+    width: 150%;
+    max-width: 320px;
+}
+
+p {
+    line-height: 1.5; 
+    margin: 5px 0;
+}
+
+h2 {
+    color: rgb(207, 0, 0);
+    font-size: 28px;
+}
+
+#titulo2 {
+    color: rgb(207, 0, 0); 
+    font-size: clamp(40px, 10vw, 70px);
+    text-shadow: 10px 10px 5px rgb(22, 3, 3);
+    text-align: center;
+    margin: 0;
+}
+
+
+.autoShow { animation: autoShow 2s forwards; }
+@keyframes autoShow {
+    from { opacity: 0; transform: translateX(-50px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.autoShow2 { animation: autoShow2 2.5s forwards; }
+@keyframes autoShow2 {
+    from { opacity: 0; transform: translateX(50px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+.rotate {
+    animation: rotate linear;
+    animation-timeline: view(); 
+}
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+a { color: rgb(207, 0, 0); text-decoration: none; font-weight: bold; }
+
+#titulo2 {animation: autoShow3 forwards;
+         animation-timeline: view();
+}
+
+@keyframes autoShow3 {
+    from { opacity: 0; transform: translateY(-200px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#texto3 {
+    margin: 20%;
+    margin-top: 2%;
+}
+
